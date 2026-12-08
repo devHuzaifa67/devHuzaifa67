@@ -21,8 +21,10 @@ Currently expanding my knowledge in backend development, LLMs, RAG systems, and 
 - [Heart Stroke Prediction Model](https://github.com/devHuzaifa67/heart-stroke-prediction-model)
 
 ### 04. Generative AI
-- [Multi-Agent AI Research System](https://github.com/devHuzaifa67/Multi-Agent-AI-Research-Report-System)
+- [CineStruct-AI-Intelligent-Movie-Information-Extractor](https://github.com/devHuzaifa67/CineStruct-AI-Intelligent-Movie-Information-Extractor)
+- [PersonaAI-Multi-Personality-AI-Chatbot](https://github.com/devHuzaifa67/PersonaAI-Multi-Personality-AI-Chatbot)
 - [pdf-summarizer-RAG](https://github.com/devHuzaifa67/pdf-summarizer-RAG)
+- [Multi-Agent AI Research System](https://github.com/devHuzaifa67/Multi-Agent-AI-Research-Report-System)
 - [AI Video Assistant with RAG](https://github.com/devHuzaifa67/AI-Video-Assistant-With-RAG)
 
 ### 05. Agentic AI

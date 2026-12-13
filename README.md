@@ -19,6 +19,7 @@ Currently expanding my knowledge in backend development, LLMs, RAG systems, and 
 ### 03. Machine Learning
 - [Car Price Prediction API](https://github.com/devHuzaifa67/car-prediction)
 - [Heart Stroke Prediction Model](https://github.com/devHuzaifa67/heart-stroke-prediction-model)
+- [End-to-End Movie Recommendation System](https://github.com/devHuzaifa67/End-to-End-Movie-Recommendation-System)
 
 ### 04. Generative AI
 - [CineStruct-AI-Intelligent-Movie-Information-Extractor](https://github.com/devHuzaifa67/CineStruct-AI-Intelligent-Movie-Information-Extractor)
